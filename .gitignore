@@ -333,3 +333,6 @@ docs/designs/tree-sitter-analyzer-*.md
 
 # Claude local settings
 .claude/settings.local.json
+
+# Reference projects (local research only, not distributed — see ding_notes/reference_projects_list.md)
+reference_projects/
